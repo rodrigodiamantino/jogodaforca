@@ -1,7 +1,7 @@
 import random
 
 print(' _______________________')
-print('|***********************|')
+print('|                       |')
 print('|**** JOGO DA FORCA ****|')
 print('|     Tema: Animais     |')    
 print('|_______________________|\n')    
